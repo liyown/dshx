@@ -72,7 +72,7 @@
   },
   "dependencies": {
     "execa": "catalog:",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "zod": "catalog:"
   },
   "devDependencies": {

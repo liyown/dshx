@@ -83,7 +83,7 @@
     "citty": "0.2.2",
     "diff": "9.0.0",
     "execa": "catalog:",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "typescript": "catalog:",
     "vite": "catalog:",
     "write-file-atomic": "7.0.0",
